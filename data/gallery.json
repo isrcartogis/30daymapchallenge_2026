@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T19:30:19.397Z",
+  "updatedAt": "2026-11-29T19:36:05.012Z",
   "entries": [
     {
       "id": "F935FB83B3B8472FADFB24664B7FA05A",
@@ -688,6 +688,18 @@
       "accessibleDescription": "גולגולת של להקת Misfits מדגימה עיוותים דרך 12 היטלים שונים",
       "credits": "מפה מקורית מאתגר 2025: ArcGIS Pro;\r\nאנימציה: Claude",
       "url": "https://x.com/ShellyElbazZ/status/2123682780542304356?a=DIxOJ0K827x-zob-pwM&s=20"
+    },
+    {
+      "id": "A7636EADC67E4016AF817297A908F047",
+      "day": 23,
+      "theme": "חושים: טעם",
+      "title": "רחובות בטעמים",
+      "displayName": "איתן וייס שינברג",
+      "description": "טעמים של שמות רחובות בארץ",
+      "accessibleDescription": "מפה וגרף של שמות רחובות בארץ לפי הטעם של האוכל",
+      "credits": "OSM\r\nעיבוד טקסט ומפה בקלוד ו-QGIS",
+      "image": "assets/gallery/A7636EADC67E4016AF817297A908F047-557e01cadbc277cb9bb8efa58f785574543431c5.png",
+      "imageAltText": "מפה וגרף של שמות רחובות בארץ לפי הטעם של האוכל"
     },
     {
       "id": "960ED93465BA4BFD8B8A17A0354773FC",
