@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T05:30:24.682Z",
+  "updatedAt": "2026-11-30T05:31:14.633Z",
   "entries": [
     {
       "id": "F935FB83B3B8472FADFB24664B7FA05A",
@@ -677,6 +677,18 @@
       "credits": "נתונים: OSM",
       "image": "assets/gallery/9D900EC39319437A9DC9715DDD3C5ADF-b37b4a87aff97f63d78b9ac78664eb3d9b338d04.png",
       "imageAltText": "מחלף בן שמן מנתוני osm (לאחר עיבוד קל) בסגנון קלטי"
+    },
+    {
+      "id": "1130A28A9F46452B85103798258FC6C4",
+      "day": 21,
+      "theme": "OpenStreetMap",
+      "title": "OSM ואני",
+      "displayName": "איתן וייס שינברג",
+      "description": "האפליקציות השונות בהן אני מתשמש ב-OSM",
+      "accessibleDescription": "ארבע אפליקציות שונות מבוססות OSM שאני משתמש בהן ביומיום לשימושים שונים",
+      "credits": "OSM",
+      "image": "assets/gallery/1130A28A9F46452B85103798258FC6C4-77c1d59a835e49c112214b70ee068a56d4999d07.png",
+      "imageAltText": "ארבע אפליקציות שונות מבוססות OSM שאני משתמש בהן ביומיום לשימושים שונים"
     },
     {
       "id": "ABF88C7EAE854C6C94C37BD3D29D78D3",
